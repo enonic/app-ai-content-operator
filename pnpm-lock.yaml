@@ -25,7 +25,7 @@ importers:
         version: 2.0.1(nanostores@1.5.5)(react@19.3.1)
       focus-trap-react:
         specifier: ~12.0.3
-        version: 12.0.4(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 12.0.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       i18next:
         specifier: ~27.2.9
         version: 27.2.9(typescript@7.0.2)
@@ -43,7 +43,7 @@ importers:
         version: 4.6.2
       lucide-react:
         specifier: ~1.80.0
-        version: 1.80.0(@types/react@19.3.2)(react@19.3.1)
+        version: 1.80.0(@types/react@19.3.3)(react@19.3.1)
       nanoid:
         specifier: ~6.0.2
         version: 6.0.2
@@ -55,7 +55,7 @@ importers:
         version: 10.29.8
       react-i18next:
         specifier: ~18.0.3
-        version: 18.0.3(@types/react@19.3.2)(i18next@27.2.9(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)
+        version: 18.0.3(@types/react@19.3.3)(i18next@27.2.9(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)
       slate:
         specifier: ~0.147.4
         version: 0.147.4
@@ -64,7 +64,7 @@ importers:
         version: 0.144.0(slate@0.147.4)
       slate-react:
         specifier: ~0.147.6
-        version: 0.147.6(@types/lodash@4.17.27)(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(slate-dom@0.147.3(slate@0.147.4))(slate@0.147.4)
+        version: 0.147.6(@types/lodash@4.17.27)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(slate-dom@0.147.3(slate@0.147.4))(slate@0.147.4)
       tw-animate-css:
         specifier: ^1.4.0
         version: 1.4.0
@@ -98,7 +98,7 @@ importers:
         version: 8.1.4
       '@enonic/ui':
         specifier: ^1.6.0
-        version: 1.7.1(@radix-ui/react-slot@1.5.0(@types/react@19.3.2)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tw-animate-css@1.4.0)
+        version: 1.7.1(@radix-ui/react-slot@1.5.0(@types/react@19.3.3)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tw-animate-css@1.4.0)
       '@enonic/ui-types':
         specifier: ^0.7.0
         version: 0.7.0
@@ -110,13 +110,13 @@ importers:
         version: 2.10.6(@babel/core@7.29.13)(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)
       '@storybook/addon-docs':
         specifier: ~10.6.5
-        version: 10.6.9(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
+        version: 10.6.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
       '@storybook/addon-themes':
         specifier: ~10.6.3
-        version: 10.6.9(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
+        version: 10.6.9(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
       '@storybook/preact-vite':
         specifier: ~10.6.0
-        version: 10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
+        version: 10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
       '@swc/core':
         specifier: ^1.16.22
         version: 1.16.22
@@ -142,11 +142,11 @@ importers:
         specifier: ~26.6.6
         version: 26.6.10
       '@types/react':
-        specifier: ~19.3.0
-        version: 19.3.2
+        specifier: ~19.3.3
+        version: 19.3.3
       '@types/react-dom':
         specifier: ~19.3.0
-        version: 19.3.0(@types/react@19.3.2)
+        version: 19.3.0(@types/react@19.3.3)
       '@typescript/native-preview':
         specifier: 7.0.0-dev.20260707.2
         version: 7.0.0-dev.20260707.2
@@ -158,7 +158,7 @@ importers:
         version: 31.0.1
       storybook:
         specifier: ~10.6.6
-        version: 10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
+        version: 10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
       tailwindcss:
         specifier: ~4.3.5
         version: 4.3.5
@@ -1489,8 +1489,8 @@ packages:
     peerDependencies:
       '@types/react': ^19.3.0
 
-  '@types/react@19.3.2':
-    resolution: {integrity: sha512-0QJbb58RxWJL3VAa5tvk7QhJamz0S+MpFL2xDuF/+THRR+kldyhPjRZ1iwvK45AEHZ1BVGS3otPsl7QlNVRizQ==}
+  '@types/react@19.3.3':
+    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
   '@types/retry@0.12.0':
     resolution: {integrity: sha512-wWKOClTTiizcZhXnPY4wikVAwmdYHp8q6DmC+EJUzAMsycb7HB32Kh9RN4+0gExjmPmZSAQjgURXIGATPegAvA==}
@@ -3148,13 +3148,13 @@ snapshots:
 
   '@enonic/ui-types@0.7.0': {}
 
-  '@enonic/ui@1.7.1(@radix-ui/react-slot@1.5.0(@types/react@19.3.2)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tw-animate-css@1.4.0)':
+  '@enonic/ui@1.7.1(@radix-ui/react-slot@1.5.0(@types/react@19.3.3)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tw-animate-css@1.4.0)':
     dependencies:
-      '@radix-ui/react-slot': 1.5.0(@types/react@19.3.2)(react@19.3.1)
+      '@radix-ui/react-slot': 1.5.0(@types/react@19.3.3)(react@19.3.1)
       class-variance-authority: 0.7.1
       clsx: 2.1.1
-      focus-trap-react: 12.0.4(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      lucide-react: 1.80.0(@types/react@19.3.2)(react@19.3.1)
+      focus-trap-react: 12.0.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      lucide-react: 1.80.0(@types/react@19.3.3)(react@19.3.1)
       tailwind-merge: 3.7.1
     optionalDependencies:
       react: 19.3.1
@@ -3276,10 +3276,10 @@ snapshots:
 
   '@juggle/resize-observer@3.4.0': {}
 
-  '@mdx-js/react@3.1.1(@types/react@19.3.2)(react@19.3.1)':
+  '@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       '@types/mdx': 2.0.14
-      '@types/react': 19.3.2
+      '@types/react': 19.3.3
       react: 19.3.1
 
   '@nanostores/react@2.0.1(nanostores@1.5.5)(react@19.3.1)':
@@ -3611,18 +3611,18 @@ snapshots:
 
   '@protobufjs/utf8@1.1.2': {}
 
-  '@radix-ui/react-compose-refs@1.1.5(@types/react@19.3.2)(react@19.3.1)':
+  '@radix-ui/react-compose-refs@1.1.5(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.2
+      '@types/react': 19.3.3
 
-  '@radix-ui/react-slot@1.5.0(@types/react@19.3.2)(react@19.3.1)':
+  '@radix-ui/react-slot@1.5.0(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
-      '@radix-ui/react-compose-refs': 1.1.5(@types/react@19.3.2)(react@19.3.1)
+      '@radix-ui/react-compose-refs': 1.1.5(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.2
+      '@types/react': 19.3.3
 
   '@rollup/pluginutils@4.2.1':
     dependencies:
@@ -3635,29 +3635,29 @@ snapshots:
       estree-walker: 2.0.2
       picomatch: 4.0.7
 
-  '@storybook/addon-docs@10.6.9(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
+  '@storybook/addon-docs@10.6.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
     dependencies:
-      '@mdx-js/react': 3.1.1(@types/react@19.3.2)(react@19.3.1)
+      '@mdx-js/react': 3.1.1(@types/react@19.3.3)(react@19.3.1)
       '@storybook/icons': 2.2.0(react@19.3.1)
-      '@storybook/react-dom-shim': 10.6.9(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
+      '@storybook/react-dom-shim': 10.6.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
+      storybook: 10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
       ts-dedent: 2.3.0
       unplugin: 2.3.11
     optionalDependencies:
-      '@types/react': 19.3.2
+      '@types/react': 19.3.3
     transitivePeerDependencies:
       - '@types/react-dom'
 
-  '@storybook/addon-themes@10.6.9(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
+  '@storybook/addon-themes@10.6.9(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
     dependencies:
-      storybook: 10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
+      storybook: 10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
       ts-dedent: 2.3.0
 
-  '@storybook/builder-vite@10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
+  '@storybook/builder-vite@10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
     dependencies:
-      storybook: 10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
+      storybook: 10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
       ts-dedent: 2.3.0
       vite: '@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2)'
 
@@ -3667,29 +3667,29 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@storybook/preact-vite@10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
+  '@storybook/preact-vite@10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
     dependencies:
-      '@storybook/builder-vite': 10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
-      '@storybook/preact': 10.6.9(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
+      '@storybook/builder-vite': 10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
+      '@storybook/preact': 10.6.9(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
       preact: 10.29.8
-      storybook: 10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
+      storybook: 10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
       vite: '@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2)'
 
-  '@storybook/preact@10.6.9(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
+  '@storybook/preact@10.6.9(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
     dependencies:
       '@storybook/global': 5.0.0
       preact: 10.29.8
-      storybook: 10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
+      storybook: 10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
       ts-dedent: 2.3.0
 
-  '@storybook/react-dom-shim@10.6.9(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
+  '@storybook/react-dom-shim@10.6.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
+      storybook: 10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
     optionalDependencies:
-      '@types/react': 19.3.2
-      '@types/react-dom': 19.3.0(@types/react@19.3.2)
+      '@types/react': 19.3.3
+      '@types/react-dom': 19.3.0(@types/react@19.3.3)
 
   '@swc/core-darwin-arm64@1.16.22':
     optional: true
@@ -3920,11 +3920,11 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/react-dom@19.3.0(@types/react@19.3.2)':
+  '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.2
+      '@types/react': 19.3.3
 
-  '@types/react@19.3.2':
+  '@types/react@19.3.3':
     dependencies:
       csstype: 3.2.4
 
@@ -4419,10 +4419,10 @@ snapshots:
 
   flatted@3.4.4: {}
 
-  focus-trap-react@12.0.4(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  focus-trap-react@12.0.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@types/react': 19.3.2
-      '@types/react-dom': 19.3.0(@types/react@19.3.2)
+      '@types/react': 19.3.3
+      '@types/react-dom': 19.3.0(@types/react@19.3.3)
       focus-trap: 8.2.6
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -4639,11 +4639,11 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-react@1.80.0(@types/react@19.3.2)(react@19.3.1):
+  lucide-react@1.80.0(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.2
+      '@types/react': 19.3.3
 
   lz-string@1.5.0: {}
 
@@ -4855,13 +4855,13 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-i18next@18.0.3(@types/react@19.3.2)(i18next@27.2.9(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2):
+  react-i18next@18.0.3(@types/react@19.3.3)(i18next@27.2.9(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2):
     dependencies:
       html-parse-stringify: 4.0.1
       i18next: 27.2.9(typescript@7.0.2)
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.2
+      '@types/react': 19.3.3
       typescript: 7.0.2
 
   react-is@17.0.2: {}
@@ -4926,7 +4926,7 @@ snapshots:
     dependencies:
       slate: 0.147.4
 
-  slate-react@0.147.6(@types/lodash@4.17.27)(@types/react@19.3.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(slate-dom@0.147.3(slate@0.147.4))(slate@0.147.4):
+  slate-react@0.147.6(@types/lodash@4.17.27)(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(slate-dom@0.147.3(slate@0.147.4))(slate@0.147.4):
     dependencies:
       '@juggle/resize-observer': 3.4.0
       direction: 1.0.4
@@ -4940,7 +4940,7 @@ snapshots:
       tiny-invariant: 1.3.1
     optionalDependencies:
       '@types/lodash': 4.17.27
-      '@types/react': 19.3.2
+      '@types/react': 19.3.3
 
   slate@0.147.4: {}
 
@@ -4954,7 +4954,7 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)):
+  storybook@10.6.9(@types/react@19.3.3)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)):
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.2.0(react@19.3.1)
@@ -4974,7 +4974,7 @@ snapshots:
       use-sync-external-store: 1.7.0(react@19.3.1)
       ws: 8.23.0
     optionalDependencies:
-      '@types/react': 19.3.2
+      '@types/react': 19.3.3
       vite-plus: 1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)
     transitivePeerDependencies:
       - bufferutil
