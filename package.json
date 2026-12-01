@@ -44,7 +44,7 @@
     "lucide-react": "~1.80.0",
     "nanoid": "~6.0.2",
     "nanostores": "~1.5.5",
-    "preact": "~10.29.8",
+    "preact": "~11.2.0",
     "react-i18next": "~18.0.3",
     "slate": "~0.147.4",
     "slate-history": "~0.144.0",

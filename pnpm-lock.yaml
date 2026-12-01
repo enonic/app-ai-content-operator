@@ -51,8 +51,8 @@ importers:
         specifier: ~1.5.5
         version: 1.5.5
       preact:
-        specifier: ~10.29.8
-        version: 10.29.8
+        specifier: ~11.2.0
+        version: 11.2.0
       react-i18next:
         specifier: ~18.0.3
         version: 18.0.3(@types/react@19.3.2)(i18next@27.2.9(typescript@7.0.2))(react@19.3.1)(typescript@7.0.2)
@@ -107,7 +107,7 @@ importers:
         version: 3.6.1
       '@preact/preset-vite':
         specifier: ~2.10.6
-        version: 2.10.6(@babel/core@7.29.13)(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)
+        version: 2.10.6(@babel/core@7.29.13)(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@11.2.0)
       '@storybook/addon-docs':
         specifier: ~10.6.5
         version: 10.6.9(@types/react-dom@19.3.0(@types/react@19.3.2))(@types/react@19.3.2)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
@@ -116,7 +116,7 @@ importers:
         version: 10.6.9(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
       '@storybook/preact-vite':
         specifier: ~10.6.0
-        version: 10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
+        version: 10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@11.2.0)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
       '@swc/core':
         specifier: ^1.16.22
         version: 1.16.22
@@ -2550,10 +2550,10 @@ packages:
     resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
     engines: {node: ^10 || ^12 || >=14}
 
-  preact@10.29.8:
-    resolution: {integrity: sha512-ej2aVZ+vZ8WO7tvlQWRM9N63A0KzF9q4mWJfDUHgYaIofWY9hu74QdnQrjoPMmZi2/nZ5gN0bJCQF49xQqx09Q==}
+  preact@11.2.0:
+    resolution: {integrity: sha512-/HfHI/7N84e6GrWBJ3J280z3mLaRJiDcSvj/A+y/4AbLnND/1UlGHe1sR6oYuTGwId0nP7dqDU9OnLxMPZ7xBg==}
     peerDependencies:
-      preact-render-to-string: '>=5'
+      preact-render-to-string: '>=6.7.0'
     peerDependenciesMeta:
       preact-render-to-string:
         optional: true
@@ -3550,12 +3550,12 @@ snapshots:
 
   '@polka/url@1.0.0-next.29': {}
 
-  '@preact/preset-vite@2.10.6(@babel/core@7.29.13)(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)':
+  '@preact/preset-vite@2.10.6(@babel/core@7.29.13)(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@11.2.0)':
     dependencies:
       '@babel/core': 7.29.13
       '@babel/plugin-transform-react-jsx': 7.29.7(@babel/core@7.29.13)
       '@babel/plugin-transform-react-jsx-development': 7.29.7(@babel/core@7.29.13)
-      '@prefresh/vite': 2.4.12(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)
+      '@prefresh/vite': 2.4.12(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@11.2.0)
       '@rollup/pluginutils': 5.5.1
       babel-plugin-transform-hook-names: 1.0.2(@babel/core@7.29.13)
       debug: 4.4.3
@@ -3573,20 +3573,20 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.13
 
-  '@prefresh/core@1.5.11(preact@10.29.8)':
+  '@prefresh/core@1.5.11(preact@11.2.0)':
     dependencies:
-      preact: 10.29.8
+      preact: 11.2.0
 
   '@prefresh/utils@1.2.1': {}
 
-  '@prefresh/vite@2.4.12(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)':
+  '@prefresh/vite@2.4.12(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@11.2.0)':
     dependencies:
       '@babel/core': 7.29.13
       '@prefresh/babel-plugin': 0.5.4(@babel/core@7.29.13)
-      '@prefresh/core': 1.5.11(preact@10.29.8)
+      '@prefresh/core': 1.5.11(preact@11.2.0)
       '@prefresh/utils': 1.2.1
       '@rollup/pluginutils': 4.2.1
-      preact: 10.29.8
+      preact: 11.2.0
       vite: '@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2)'
     transitivePeerDependencies:
       - supports-color
@@ -3667,18 +3667,18 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@storybook/preact-vite@10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
+  '@storybook/preact-vite@10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(preact@11.2.0)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
     dependencies:
       '@storybook/builder-vite': 10.6.9(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2))(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
-      '@storybook/preact': 10.6.9(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
-      preact: 10.29.8
+      '@storybook/preact': 10.6.9(preact@11.2.0)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))
+      preact: 11.2.0
       storybook: 10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
       vite: '@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(esbuild@0.28.2)(jiti@2.7.0)(typescript@7.0.2)'
 
-  '@storybook/preact@10.6.9(preact@10.29.8)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
+  '@storybook/preact@10.6.9(preact@11.2.0)(storybook@10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2)))':
     dependencies:
       '@storybook/global': 5.0.0
-      preact: 10.29.8
+      preact: 11.2.0
       storybook: 10.6.9(@types/react@19.3.2)(react@19.3.1)(vite-plus@1.8.0(@types/node@26.6.10)(@typescript/native-preview@7.0.0-dev.20260707.2)(@vitest/ui@5.1.1(vitest@5.1.1))(esbuild@0.28.2)(jiti@2.7.0)(jsdom@31.0.1)(typescript@7.0.2))
       ts-dedent: 2.3.0
 
@@ -4826,7 +4826,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.4
 
-  preact@10.29.8: {}
+  preact@11.2.0: {}
 
   pretty-format@27.5.1:
     dependencies:
