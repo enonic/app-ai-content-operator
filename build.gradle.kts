@@ -40,7 +40,7 @@ repositories {
 
 node {
     download = true
-    version = "24.22.3"
+    version = "24.23.0"
     pnpmVersion = "11.29.0"
 }
 
