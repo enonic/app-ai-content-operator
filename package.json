@@ -83,7 +83,7 @@
     "jsdom": "~31.2.0",
     "storybook": "~11.0.7",
     "tailwindcss": "~4.3.5",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
