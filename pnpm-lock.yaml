@@ -97,11 +97,11 @@ importers:
         specifier: ^8
         version: 8.1.4
       '@enonic/ui':
-        specifier: ^1.6.0
-        version: 1.7.1(@radix-ui/react-slot@1.5.0(@types/react@19.3.3)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tw-animate-css@1.4.0)
+        specifier: ^1.8.0
+        version: 1.8.0(@radix-ui/react-slot@1.5.0(@types/react@19.3.3)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tw-animate-css@1.4.0)
       '@enonic/ui-types':
-        specifier: ^0.7.0
-        version: 0.7.0
+        specifier: ^0.8.0
+        version: 0.8.0
       '@google/genai':
         specifier: ~3.9.0
         version: 3.9.0
@@ -313,12 +313,12 @@ packages:
   '@enonic-types/lib-websocket@8.1.4':
     resolution: {integrity: sha512-g+Z4AoqqECDIC9YCBwB73B/tZ64Hq6ebmNMDSbzQ9EJf8eBErKWA7khUcZunLicmjPP5xjscmxJAg0NUS6HlQw==}
 
-  '@enonic/ui-types@0.7.0':
-    resolution: {integrity: sha512-rwjR8jZSz9dXgiinCyyCE1GdPEnJTPBVBVnky0D7DBpKZbmdqRJyvNpLTeEYNCg0n4WwDNyc5G8lGS9vqdm/Zw==}
+  '@enonic/ui-types@0.8.0':
+    resolution: {integrity: sha512-T0AdjP1uLfdBgxiVhEEpTz664ZZPA0eLvjAYV8NYPDhSYDyq3wMyIkoRRY/7mXJDEDprw18LPJLlWDcrgBDa4w==}
     engines: {node: '>=22.12.0'}
 
-  '@enonic/ui@1.7.1':
-    resolution: {integrity: sha512-2eyRuBxyebnder2TKPnnzGDDYnB835Ckcs/GbdPuoTn/i8pmzKYJpS7x+qBuaH1kGMMmEqKm/aDFUFyXvKhVjg==}
+  '@enonic/ui@1.8.0':
+    resolution: {integrity: sha512-3Z4+22UJuNIqlVM94MnWePB/SZp7IQfj8OBsGNxeEw4hUM5xYG3Mk/1a3uPMV4HejXMe+B0rAG8EjGGRVH1b8Q==}
     engines: {node: '>=24.16.0', pnpm: '>=11.4.0'}
     peerDependencies:
       '@radix-ui/react-slot': ^1.2.0
@@ -2308,6 +2308,15 @@ packages:
       '@types/react':
         optional: true
 
+  lucide-react@1.94.0:
+    resolution: {integrity: sha512-24k8ZpNKUwjFWDVjNwywaE6Do7tWZNidqAk2oRWxvRd8u6xVOnmrcqUHpnwAJey76Kv3HHGZb0F/doLvuunJSQ==}
+    peerDependencies:
+      '@types/react': '*'
+      react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+
   lz-string@1.5.0:
     resolution: {integrity: sha512-h5bgJWpxJNswbU7qCrV0tIKQCaS3blPDrqKWx+QxzuzL1zGUzij9XCWLrSLsJPu5t+eWA/ycetzYAO5IOMcWAQ==}
     hasBin: true
@@ -2578,8 +2587,8 @@ packages:
   tabbable@6.5.2:
     resolution: {integrity: sha512-XgdnB1nGU6KU4VgMnZPaZCx7M1hBrLyEiZYau2G2gq9UT0d7d4FUBlNX7vvPlm/B1vk1PjrzJBx9Lbv4fsqS9g==}
 
-  tailwind-merge@3.7.1:
-    resolution: {integrity: sha512-v7y4BV4FUlO8exj/4M5UXKeoowDiuugVUg3tkMNIyOUCOHy5xp8+5aWQeXCtZ2491sUV1YPsVeM9EveZ6/xuZQ==}
+  tailwind-merge@3.7.3:
+    resolution: {integrity: sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==}
 
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
@@ -2644,6 +2653,7 @@ packages:
 
   tw-animate-css@1.4.0:
     resolution: {integrity: sha512-7bziOlRqH0hJx80h/3mbicLW7o8qLsH5+RaLR2t+OHM3D0JlWGODQKQ4cxbK7WlvmUxpcj6Kgu6EKqjrGFe3QQ==}
+    deprecated: Versions prior to 1.5.0 are no longer maintained. Please update to version 1.5.0+
 
   typescript@7.0.2:
     resolution: {integrity: sha512-8FYau96o3NKOhbjKi/qNvG/W5jhzxkbdm5sj9AbZ/5T5sWqn3hJgLfGx27sRKZWTvyzCP8dLRBTf5tBTSRVUNA==}
@@ -2982,16 +2992,16 @@ snapshots:
 
   '@enonic-types/lib-websocket@8.1.4': {}
 
-  '@enonic/ui-types@0.7.0': {}
+  '@enonic/ui-types@0.8.0': {}
 
-  '@enonic/ui@1.7.1(@radix-ui/react-slot@1.5.0(@types/react@19.3.3)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tw-animate-css@1.4.0)':
+  '@enonic/ui@1.8.0(@radix-ui/react-slot@1.5.0(@types/react@19.3.3)(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tw-animate-css@1.4.0)':
     dependencies:
       '@radix-ui/react-slot': 1.5.0(@types/react@19.3.3)(react@19.3.1)
       class-variance-authority: 0.7.1
       clsx: 2.1.1
       focus-trap-react: 12.0.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      lucide-react: 1.91.0(@types/react@19.3.3)(react@19.3.1)
-      tailwind-merge: 3.7.1
+      lucide-react: 1.94.0(@types/react@19.3.3)(react@19.3.1)
+      tailwind-merge: 3.7.3
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -4374,6 +4384,12 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.3
 
+  lucide-react@1.94.0(@types/react@19.3.3)(react@19.3.1):
+    dependencies:
+      react: 19.3.1
+    optionalDependencies:
+      '@types/react': 19.3.3
+
   lz-string@1.5.0: {}
 
   magic-string@0.30.21:
@@ -4677,7 +4693,7 @@ snapshots:
 
   tabbable@6.5.2: {}
 
-  tailwind-merge@3.7.1: {}
+  tailwind-merge@3.7.3: {}
 
   tailwindcss@4.3.5: {}
 
