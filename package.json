@@ -46,9 +46,9 @@
     "nanostores": "~1.5.5",
     "preact": "~11.3.0",
     "react-i18next": "~18.0.5",
-    "slate": "~0.148.0",
-    "slate-history": "~0.148.0",
-    "slate-react": "~0.148.0",
+    "slate": "~0.148.4",
+    "slate-history": "~0.148.1",
+    "slate-react": "~0.148.2",
     "tw-animate-css": "^1.5.0"
   },
   "devDependencies": {
